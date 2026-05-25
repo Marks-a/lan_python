@@ -1,0 +1,2 @@
+pip install flask zeroconf
+pyinstaller --onefile .\lan_share.py
